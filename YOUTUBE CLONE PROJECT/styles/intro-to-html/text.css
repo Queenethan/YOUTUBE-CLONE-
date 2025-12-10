@@ -1,0 +1,51 @@
+text-title {
+        font-family: Roboto;
+        font-size: 18px;
+        font-weight: bold;
+        width: 280px;
+        margin-top: 50px;
+        line-height: 24px;
+        margin-bottom: 5px;
+        
+    }
+    .view-title {
+        font-family: Roboto;
+        color: rgb(96, 96, 96);
+        margin-top: 0;
+        font-size: 13px;
+        margin-bottom: 20px;
+        
+    }
+    .author {
+        color: rgb(96, 96, 96);
+        font-family: Roboto;
+        font-size: 14px;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    .description {
+        font-family: Roboto;
+        color: rgb(96, 96, 96);
+        font-size: 14px;
+        width: 280px;
+        line-height: 20px;
+        margin-top: 0;
+        margin-bottom: 120px;
+    }
+    .apple {
+        margin-top: 0;
+        font-family: Roboto;
+        font-size: 14px;
+        background-color: rgb(227, 65, 64);
+        color: white;
+        padding-top: 16px;
+        padding-bottom: 16px;
+        text-align: center;
+    }
+
+    .shop-now:hover {
+        text-decoration: underline;
+        cursor: pointer;
+        
+    }
